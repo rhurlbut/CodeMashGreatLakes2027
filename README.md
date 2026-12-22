@@ -1,34 +1,49 @@
 # CodeMashGreatLakes2027-
 Pre-compiler materials for "Threat Modeling with AI – Half-day Workshop".
-4-hour pre-compiler workshop.
-Presented by Robert Hurlbut (January 14, 2027)
+
+4-hour pre-compiler workshop presented by Robert Hurlbut (January 14, 2027).
 
 Preparation:
 Check out this video on "Developing a Threat Modeling Mindset" by Robert Hurlbut (part of Threat Modeling Hackathon 2025 Workshop):
+
 https://www.youtube.com/watch?v=1e4AUaNV9Yw
+
 (57 minutes)
+
 It gives a good background on many concepts we will cover in this workshop.
 
 Handout(s):
+
 CodeMashGreatLakes2027-Threat-Modeling-with-AI-Workshop-RobertHurlbut.pdf
 
 PayVault_Case_Study.pdf
 
 Strongly encouraged: Please bring your laptop. Most exercises will use your laptop.
+
 -Windows, Mac, or Linux OS
+
 -At least 64 GB is ideal for some local LLMs (not required, but recommended - see below)
+
 -At least 12 GB or 16 GB VRAM and/or a significant GPU (more than 12 GB is great) to run local LLMs (not required, but recommended - see below)
 
 Look at StrideGPT
-Direct link: https://stridegpt.streamlit.app/ (if not running an LLM locally - otherwise, it can be run locally through a localhost in a Docker container) 
-Github: https://github.com/mrwadams/stride-gpt (instructions included on how to set up on Docker and to use Ollama)
 
-TM-Bench: https://www.tmbench.com/ (Benchmark for LLM-Based Threat Modeling)
+-Direct link: https://stridegpt.streamlit.app/ (if not running an LLM locally - otherwise, it can be run locally through a localhost in a Docker container) 
+
+-Github: https://github.com/mrwadams/stride-gpt (instructions included on how to set up on Docker and to use Ollama)
+
+-TM-Bench: https://www.tmbench.com/ (Benchmark for LLM-Based Threat Modeling)
 
 3a. Run LLMs locally (ideal, less risk):
+
 -Install Docker (https://www.docker.com/)
+
 -Install Ollama (https://ollama.com/)
+
 -Download models locally (see https://www.tmbench.com/ for comparisons of models useful for StrideGPT)
+
 and/or
+
 3b. Run LLMs remotely (more risk):
+
 -Be sure to have a working API key to an LLM: OpenAI ChatGPT, Microsoft CoPilot, Claude.ai, Google Gemini, X Grok, etc.
