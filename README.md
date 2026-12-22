@@ -1,7 +1,4 @@
-# CodeMashGreatLakes2027
-
-Code Mash Great Lakes 2027 Conference
-
+# Code Mash Great Lakes 2027
 Pre-compiler materials for "Threat Modeling with AI – Half-day Workshop".
 
 4-hour pre-compiler workshop presented by Robert Hurlbut (Wed, Jan 13, 2027, 08:00 AM-12:00 PM ET).
