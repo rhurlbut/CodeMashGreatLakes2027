@@ -3,20 +3,18 @@ Pre-compiler materials for "Threat Modeling with AI – Half-day Workshop".
 
 4-hour pre-compiler workshop presented by Robert Hurlbut (January 14, 2027).
 
-<mark>Preparation:</mark>
-Check out this video on "Developing a Threat Modeling Mindset" by Robert Hurlbut (part of Threat Modeling Hackathon 2025 Workshop):
+<mark>1. Preparation:</mark>
 
-https://www.youtube.com/watch?v=1e4AUaNV9Yw
+Check out this video on "Developing a Threat Modeling Mindset" by Robert Hurlbut (part of Threat Modeling Hackathon 2025 Workshop): https://www.youtube.com/watch?v=1e4AUaNV9Yw (57 minutes). It gives a good background on many concepts we will cover in this workshop.
 
-(57 minutes)
+<mark>2. Handout(s):</mark>
 
-It gives a good background on many concepts we will cover in this workshop.
-
-<mark>Handout(s):</mark>
 -CodeMashGreatLakes2027-Threat-Modeling-with-AI-Workshop-RobertHurlbut.pdf
+
 -PayVault_Case_Study.pdf
 
 <mark>Strongly encouraged:</mark>
+
 Please bring your laptop. Most exercises will use your laptop.
 -Windows, Mac, or Linux OS
 
@@ -32,7 +30,7 @@ Look at StrideGPT
 
 -TM-Bench: https://www.tmbench.com/ (Benchmark for LLM-Based Threat Modeling)
 
-3a. Run LLMs locally (ideal, less risk):
+<mark>3a. Run LLMs locally (ideal, less risk):</mark>
 
 -Install Docker (https://www.docker.com/)
 
@@ -40,8 +38,8 @@ Look at StrideGPT
 
 -Download models locally (see https://www.tmbench.com/ for comparisons of models useful for StrideGPT)
 
-and/or
+<mark>and/or</mark>
 
-3b. Run LLMs remotely (more risk):
+<mark>3b. Run LLMs remotely (more risk):</mark>
 
 -Be sure to have a working API key to an LLM: OpenAI ChatGPT, Microsoft CoPilot, Claude.ai, Google Gemini, X Grok, etc.
