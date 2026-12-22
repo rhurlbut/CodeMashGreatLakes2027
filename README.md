@@ -3,7 +3,7 @@ Pre-compiler materials for "Threat Modeling with AI – Half-day Workshop".
 
 4-hour pre-compiler workshop presented by Robert Hurlbut (January 14, 2027).
 
-Preparation:
+<mark>Preparation:</mark>
 Check out this video on "Developing a Threat Modeling Mindset" by Robert Hurlbut (part of Threat Modeling Hackathon 2025 Workshop):
 
 https://www.youtube.com/watch?v=1e4AUaNV9Yw
@@ -12,14 +12,12 @@ https://www.youtube.com/watch?v=1e4AUaNV9Yw
 
 It gives a good background on many concepts we will cover in this workshop.
 
-Handout(s):
+<mark>Handout(s):</mark>
+-CodeMashGreatLakes2027-Threat-Modeling-with-AI-Workshop-RobertHurlbut.pdf
+-PayVault_Case_Study.pdf
 
-CodeMashGreatLakes2027-Threat-Modeling-with-AI-Workshop-RobertHurlbut.pdf
-
-PayVault_Case_Study.pdf
-
-Strongly encouraged: Please bring your laptop. Most exercises will use your laptop.
-
+<mark>Strongly encouraged:</mark>
+Please bring your laptop. Most exercises will use your laptop.
 -Windows, Mac, or Linux OS
 
 -At least 64 GB is ideal for some local LLMs (not required, but recommended - see below)
