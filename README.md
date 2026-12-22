@@ -1,11 +1,11 @@
 # CodeMashGreatLakes2027-
 Pre-compiler materials for "Threat Modeling with AI – Half-day Workshop".
 
-4-hour pre-compiler workshop presented by Robert Hurlbut (January 14, 2027).
+4-hour pre-compiler workshop presented by Robert Hurlbut (January 13, 2027, 8:00 AM-12:00 PM).
 
 <mark>1. Preparation:</mark>
 
-Check out this video on "Developing a Threat Modeling Mindset" by Robert Hurlbut (part of Threat Modeling Hackathon 2025 Workshop): https://www.youtube.com/watch?v=1e4AUaNV9Yw (57 minutes). It gives a good background on many concepts we will cover in this workshop.
+Watch this video, "Developing a Threat Modeling Mindset," by Robert Hurlbut (part of the Threat Modeling Hackathon 2025 Workshop): https://www.youtube.com/watch?v=1e4AUaNV9Yw (57 minutes). It gives a good background on many concepts we will cover in this workshop.
 
 <mark>2. Handout(s):</mark>
 
