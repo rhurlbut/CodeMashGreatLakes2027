@@ -13,7 +13,7 @@ Check out this video on "Developing a Threat Modeling Mindset" by Robert Hurlbut
 
 -PayVault_Case_Study.pdf
 
-<mark>Strongly encouraged:</mark>
+<mark>3. Equipment to bring - strongly encouraged:</mark>
 
 Please bring your laptop. Most exercises will use your laptop.
 -Windows, Mac, or Linux OS
@@ -30,7 +30,7 @@ Look at StrideGPT
 
 -TM-Bench: https://www.tmbench.com/ (Benchmark for LLM-Based Threat Modeling)
 
-<mark>3a. Run LLMs locally (ideal, less risk):</mark>
+<mark>4a. Run LLMs locally (ideal, less risk):</mark>
 
 -Install Docker (https://www.docker.com/)
 
@@ -40,6 +40,6 @@ Look at StrideGPT
 
 <mark>and/or</mark>
 
-<mark>3b. Run LLMs remotely (more risk):</mark>
+<mark>4b. Run LLMs remotely (more risk):</mark>
 
 -Be sure to have a working API key to an LLM: OpenAI ChatGPT, Microsoft CoPilot, Claude.ai, Google Gemini, X Grok, etc.
